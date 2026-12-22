@@ -1,0 +1,19 @@
+id: f94f3027-5594-4948-90cc-f4163850354f.osn
+title: HTML Document with Bootstrap UI
+owner: Ram
+output_spec: >-
+  An HTML document that includes Bootstrap CSS framework and uses Bootstrap classes and components
+  to structure and style a responsive user interface.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The rendered page displaying a Bootstrap-styled interface with visible Bootstrap components
+      (such as a navbar, buttons, cards, or grid layout) and responsive styling applied.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: f94f3027-5594-4948-90cc-f4163850354f.osn

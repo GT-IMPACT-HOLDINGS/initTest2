@@ -21,6 +21,15 @@
         "child_osn_ids": [],
         "standard_ancestor_osn_ids": []
       }
+    },
+    {
+      "id": "f94f3027-5594-4948-90cc-f4163850354f.osn",
+      "path": "f94f3027-5594-4948-90cc-f4163850354f.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
     }
   ]
 }
