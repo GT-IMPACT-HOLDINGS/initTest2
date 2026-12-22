@@ -12,8 +12,7 @@ success_evidences:
       The delivered HTML page opened in a browser, showing the text 'Init test 2' rendered on the
       page.
 graph:
-  parent_osn_ids:
-    - f94f3027-5594-4948-90cc-f4163850354f.osn
+  parent_osn_ids: []
   child_osn_ids: []
   standard_ancestor_osn_ids: []
 schema_version: osn/0.4

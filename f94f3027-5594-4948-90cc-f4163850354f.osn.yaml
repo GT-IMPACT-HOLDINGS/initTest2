@@ -16,5 +16,6 @@ graph:
   child_osn_ids: []
   standard_ancestor_osn_ids:
     - 12242b79-549c-4fb9-ba90-1d9b50c044b7.osn
+    - ecd81956-d319-41ab-9310-62ee5e64a08f.osn
 schema_version: osn/0.4
 file_name: f94f3027-5594-4948-90cc-f4163850354f.osn
