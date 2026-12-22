@@ -1,0 +1,17 @@
+id: 12242b79-549c-4fb9-ba90-1d9b50c044b7.osn
+title: HTML with Black Background and Blue Text
+owner: Ram
+output_spec: >-
+  An HTML document with CSS styling that renders a black background and blue text throughout,
+  ensuring legible and consistent visual presentation.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: The rendered page displaying black background with blue text content.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 12242b79-549c-4fb9-ba90-1d9b50c044b7.osn
