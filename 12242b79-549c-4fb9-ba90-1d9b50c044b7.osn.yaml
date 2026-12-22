@@ -10,7 +10,8 @@ success_evidences:
     direct: true
     inspection_prompt: The rendered page displaying black background with blue text content.
 graph:
-  parent_osn_ids: []
+  parent_osn_ids:
+    - ecd81956-d319-41ab-9310-62ee5e64a08f.osn
   child_osn_ids: []
   standard_ancestor_osn_ids: []
 schema_version: osn/0.4
