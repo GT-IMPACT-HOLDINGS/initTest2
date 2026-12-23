@@ -3,7 +3,7 @@ title: HTML Page with Init Test 2
 owner: Ram
 output_spec: >-
   An HTML page displaying 'Init test 2' as a standalone file that renders correctly in any browser
-  without external dependencies.
+  without external dependencies. xxx
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
