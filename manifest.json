@@ -16,12 +16,24 @@
       }
     },
     {
+      "id": "517b6d8c-ea89-4862-bc32-188152e5b618.osn",
+      "path": "517b6d8c-ea89-4862-bc32-188152e5b618.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [
+          "ecd81956-d319-41ab-9310-62ee5e64a08f.osn"
+        ],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    },
+    {
       "id": "ecd81956-d319-41ab-9310-62ee5e64a08f.osn",
       "path": "ecd81956-d319-41ab-9310-62ee5e64a08f.osn.yaml",
       "graph": {
         "parent_osn_ids": [],
         "child_osn_ids": [
           "12242b79-549c-4fb9-ba90-1d9b50c044b7.osn",
+          "517b6d8c-ea89-4862-bc32-188152e5b618.osn",
           "f94f3027-5594-4948-90cc-f4163850354f.osn"
         ],
         "standard_ancestor_osn_ids": []

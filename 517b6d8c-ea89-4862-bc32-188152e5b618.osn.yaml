@@ -1,0 +1,19 @@
+id: 517b6d8c-ea89-4862-bc32-188152e5b618.osn
+title: Interactive Greeting Button
+owner: dror-gt
+output_spec: >-
+  A clickable button that displays the greeting 'hello' when pressed, implemented in HTML and
+  JavaScript with event handling.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: The greeting 'hello' displayed on the page after the button is pressed.
+graph:
+  parent_osn_ids:
+    - ecd81956-d319-41ab-9310-62ee5e64a08f.osn
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 517b6d8c-ea89-4862-bc32-188152e5b618.osn
+owner_github_id: 320158033
