@@ -1,0 +1,18 @@
+id: d2121612-9c2d-4884-aa6a-3638cb9aaec0.osn
+title: Sample HTML Page
+owner: dror-gt
+output_spec: A valid HTML page with structure, metadata, and content that renders correctly.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The delivered HTML page rendered in a browser, displaying the page title in the browser tab
+      and visible content in the viewport.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: d2121612-9c2d-4884-aa6a-3638cb9aaec0.osn
+owner_github_id: 320158033
