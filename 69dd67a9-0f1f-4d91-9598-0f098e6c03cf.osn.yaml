@@ -1,0 +1,20 @@
+id: 69dd67a9-0f1f-4d91-9598-0f098e6c03cf.osn
+title: Simple +/- Calculator
+owner: dror-gt
+output_spec: >-
+  Web calculator accepting numeric input, performing addition and subtraction, displaying correct
+  results.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The calculator display after entering numbers, selecting addition or subtraction, and viewing
+      the computed result.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 69dd67a9-0f1f-4d91-9598-0f098e6c03cf.osn
+owner_github_id: 320158033

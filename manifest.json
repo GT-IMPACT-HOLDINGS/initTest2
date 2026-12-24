@@ -28,6 +28,15 @@
       }
     },
     {
+      "id": "69dd67a9-0f1f-4d91-9598-0f098e6c03cf.osn",
+      "path": "69dd67a9-0f1f-4d91-9598-0f098e6c03cf.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    },
+    {
       "id": "ecd81956-d319-41ab-9310-62ee5e64a08f.osn",
       "path": "ecd81956-d319-41ab-9310-62ee5e64a08f.osn.yaml",
       "graph": {
