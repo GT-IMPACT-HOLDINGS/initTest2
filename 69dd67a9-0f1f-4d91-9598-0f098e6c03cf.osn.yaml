@@ -3,14 +3,14 @@ title: Simple +/- Calculator
 owner: dror-gt
 output_spec: >-
   Web calculator accepting numeric input, performing addition and subtraction, displaying correct
-  results. xx
+  results. Color scheme: orange and white.
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
     direct: true
     inspection_prompt: >-
-      The calculator display after entering numbers, selecting addition or subtraction, and viewing
-      the computed result.
+      The calculator interface showing orange and white colors in the display and controls after
+      entering numbers and computing a result.
 graph:
   parent_osn_ids: []
   child_osn_ids: []
