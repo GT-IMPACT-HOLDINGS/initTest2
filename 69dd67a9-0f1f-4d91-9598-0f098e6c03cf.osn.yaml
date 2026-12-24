@@ -3,7 +3,7 @@ title: Simple +/- Calculator
 owner: dror-gt
 output_spec: >-
   Web calculator accepting numeric input, performing addition and subtraction, displaying correct
-  results.
+  results. xx
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
