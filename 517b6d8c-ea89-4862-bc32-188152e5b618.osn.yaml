@@ -3,7 +3,7 @@ title: Interactive Greeting Button
 owner: dror-gt
 output_spec: >-
   A clickable button that displays the greeting 'hello' when pressed, implemented in HTML and
-  JavaScript with event handling.
+  JavaScript
 success_evidences:
   - evidence_id: ev.direct.screen_shot.1
     kind: SCREEN-SHOT
