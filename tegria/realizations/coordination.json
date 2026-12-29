@@ -1,5 +1,10 @@
 {
   "open": null,
-  "offerHold": null,
+  "offerHold": {
+    "sessionId": "s-my8xakts-jhf7eq",
+    "ownerGithubId": 320158033,
+    "ownerLogin": "dror-gt",
+    "renewedAt": "2026-12-29T16:31:01.198Z"
+  },
   "leases": []
 }
