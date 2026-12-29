@@ -1,14 +1,4 @@
 {
   "open": null,
-  "leases": [
-    {
-      "sessionId": "s-my8mkk63-n39r81",
-      "kind": "sync",
-      "ownerGithubId": 320158033,
-      "ownerLogin": "dror-gt",
-      "workingBranch": "tegria/osng-20261229t112908z-qkf5yz",
-      "preSessionCommit": "17918b1de66eb29c00f91734fea1bbbb24af2395",
-      "renewedAt": "2026-12-29T11:30:51.569Z"
-    }
-  ]
+  "leases": []
 }
