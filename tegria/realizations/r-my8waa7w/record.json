@@ -1,0 +1,18 @@
+{
+  "id": "r-my8waa7w",
+  "volumeRoot": "9b76a53b-7c5d-446d-a4ef-46c051a3ae13.osn",
+  "realizedCommit": "34af2e281fd78ae9b78508d9eff7e223a898956a",
+  "runId": "my8wakw4_523882ff",
+  "tag": "tegria-realization-r-my8waa7w",
+  "result": "happy",
+  "inventory": [
+    {
+      "path": "tegria/realizations/r-my8waa7w/evidences/9b76a53b-7c5d-446d-a4ef-46c051a3ae13.osn/ev.direct.screen_shot.1",
+      "sha256": "67b117f72294dbf41dbe91c3ee053db957969dcd1119e7b3c0872c3466123486"
+    },
+    {
+      "path": "tegria/realizations/r-my8waa7w/artifact/index",
+      "sha256": "146b42f02f161895916f6c9ebd34cc8c905820079ded3f5c99dcbfc852418442"
+    }
+  ]
+}
