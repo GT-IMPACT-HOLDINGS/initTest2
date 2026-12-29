@@ -1,0 +1,18 @@
+id: 9b76a53b-7c5d-446d-a4ef-46c051a3ae13.osn
+title: Simple Calculator
+owner: dror-gt
+output_spec: Calculator with numeric input, basic operations, and clear display.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The calculator interface after entering two numbers and an operation, displaying the computed
+      result.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 9b76a53b-7c5d-446d-a4ef-46c051a3ae13.osn
+owner_github_id: 320158033
