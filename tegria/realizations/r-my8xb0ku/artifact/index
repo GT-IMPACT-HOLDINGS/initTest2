@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .calculator {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            width: 320px;
+        }
+
+        .display {
+            background: #2d3436;
+            color: #00ff88;
+            font-size: 2.5em;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: right;
+            margin-bottom: 20px;
+            min-height: 60px;
+            word-wrap: break-word;
+            word-break: break-all;
+            font-weight: bold;
+            font-family: 'Courier New', monospace;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            padding: 20px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.2s ease;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .number {
+            background: #ecf0f1;
+            color: #2d3436;
+        }
+
+        .number:hover {
+            background: #bdc3c7;
+        }
+
+        .operator {
+            background: #667eea;
+            color: white;
+        }
+
+        .operator:hover {
+            background: #5568d3;
+        }
+
+        .equals {
+            background: #00ff88;
+            color: #2d3436;
+            grid-column: span 2;
+        }
+
+        .equals:hover {
+            background: #00dd6f;
+        }
+
+        .clear {
+            background: #ff6b6b;
+            color: white;
+            grid-column: span 2;
+        }
+
+        .clear:hover {
+            background: #ee5a52;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <div class="display" id="display">0</div>
+        <div class="buttons">
+            <button class="clear" id="clear">Clear</button>
+            <button class="operator" id="divide">÷</button>
+            <button class="operator" id="multiply">×</button>
+            
+            <button class="number" data-number="7">7</button>
+            <button class="number" data-number="8">8</button>
+            <button class="number" data-number="9">9</button>
+            <button class="operator" id="subtract">−</button>
+            
+            <button class="number" data-number="4">4</button>
+            <button class="number" data-number="5">5</button>
+            <button class="number" data-number="6">6</button>
+            <button class="operator" id="add">+</button>
+            
+            <button class="number" data-number="1">1</button>
+            <button class="number" data-number="2">2</button>
+            <button class="number" data-number="3">3</button>
+            <button class="operator" id="decimal">.</button>
+            
+            <button class="number" data-number="0">0</button>
+            <button class="equals" id="equals">=</button>
+        </div>
+    </div>
+
+    <script>
+        const display = document.getElementById('display');
+        const numberButtons = document.querySelectorAll('.number');
+        const operatorButtons = document.querySelectorAll('.operator');
+        const equalsButton = document.getElementById('equals');
+        const clearButton = document.getElementById('clear');
+
+        let currentInput = '0';
+        let previousValue = null;
+        let operation = null;
+        let shouldResetDisplay = false;
+
+        // Update display
+        function updateDisplay() {
+            display.textContent = currentInput;
+        }
+
+        // Number button click handler
+        numberButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const number = button.getAttribute('data-number');
+                
+                if (shouldResetDisplay) {
+                    currentInput = number;
+                    shouldResetDisplay = false;
+                } else {
+                    if (currentInput === '0' && number !== '.') {
+                        currentInput = number;
+                    } else if (number === '.' && currentInput.includes('.')) {
+                        return;
+                    } else {
+                        currentInput += number;
+                    }
+                }
+                
+                updateDisplay();
+            });
+        });
+
+        // Operator button click handler
+        operatorButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const op = button.id;
+                
+                if (op === 'decimal') {
+                    if (!currentInput.includes('.')) {
+                        currentInput += '.';
+                    }
+                } else {
+                    if (previousValue === null) {
+                        previousValue = parseFloat(currentInput);
+                    } else if (!shouldResetDisplay) {
+                        const result = calculate(previousValue, parseFloat(currentInput), operation);
+                        currentInput = String(result);
+                        previousValue = result;
+                    }
+                    
+                    operation = op;
+                    shouldResetDisplay = true;
+                }
+                
+                updateDisplay();
+            });
+        });
+
+        // Equals button click handler
+        equalsButton.addEventListener('click', () => {
+            if (operation && previousValue !== null) {
+                const result = calculate(previousValue, parseFloat(currentInput), operation);
+                currentInput = String(result);
+                previousValue = null;
+                operation = null;
+                shouldResetDisplay = true;
+                updateDisplay();
+            }
+        });
+
+        // Clear button click handler
+        clearButton.addEventListener('click', () => {
+            currentInput = '0';
+            previousValue = null;
+            operation = null;
+            shouldResetDisplay = false;
+            updateDisplay();
+        });
+
+        // Calculate function
+        function calculate(prev, current, op) {
+            switch (op) {
+                case 'add':
+                    return prev + current;
+                case 'subtract':
+                    return prev - current;
+                case 'multiply':
+                    return prev * current;
+                case 'divide':
+                    return current !== 0 ? prev / current : 0;
+                default:
+                    return current;
+            }
+        }
+
+        // Initialize display
+        updateDisplay();
+    </script>
+</body>
+</html>
